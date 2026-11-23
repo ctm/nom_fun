@@ -390,12 +390,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "lazy_static"
-version = "1.5.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "20870f649af7073d53e38067b2a84312175d56ea15217e1b15bc83506ec50afb"
-
-[[package]]
 name = "libc"
 version = "0.2.191"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -438,7 +432,6 @@ dependencies = [
  "digital-duration-nom",
  "geo",
  "iana-time-zone",
- "lazy_static",
  "nom",
  "ordered-float",
  "roxmltree",
