@@ -10,7 +10,7 @@ roxmltree = { version = "0.21", features = ["std"], default-features = false }
 chrono = { version = "0.4.39", default-features = false }
 ordered-float = { version = "5.0.0", default-features = false }
 digital-duration-nom = { version = "0.6.0", path = "../../../digital-duration-nom" }
-geo = { version = "0.33", default-features = false }
+geo = { version = "0.34", default-features = false }
 clap = { version = "4.5.23", features = ["derive"] }
 chrono-tz = "0.10.0"
 iana-time-zone = "0.1.61"
